@@ -2,16 +2,18 @@
 
 ## Overview
 
-ErrandX is a full-stack service marketplace platform that connects customers with local service providers (vendors). The application allows customers to book various services like car detailing, grocery runs, and other errands, while providing vendors with a platform to manage their services and bookings.
+ErrandX is a complete Python-based location-based service marketplace platform that connects customers with local service providers (vendors). The application allows customers to book various services like car detailing, cleaning, cooking, and other errands, while providing vendors with a platform to manage their services and bookings with location-based matching and secure payment processing.
 
 ## System Architecture
 
-### Full-Stack Monorepo Architecture
-- **Frontend**: React with TypeScript using Vite as the build tool
-- **Backend**: Express.js with TypeScript
-- **Database**: PostgreSQL with Drizzle ORM
-- **UI Framework**: Tailwind CSS with shadcn/ui components
-- **Authentication**: JWT-based authentication with bcryptjs for password hashing
+### Python-Based Architecture (Complete Implementation)
+- **Backend**: FastAPI with Python 3.11 for high-performance async API
+- **Database**: PostgreSQL with PostGIS extension for geospatial operations
+- **ORM**: SQLAlchemy with Alembic for database migrations
+- **Authentication**: JWT-based authentication with bcrypt password hashing
+- **Payments**: Flutterwave payment integration with webhook support
+- **Location Services**: PostGIS for precise vendor-customer proximity matching
+- **API Documentation**: Automatic OpenAPI/Swagger documentation
 
 ### Project Structure
 ```
