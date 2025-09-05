@@ -2,7 +2,7 @@
 
 ## Overview
 
-ErrandX is a complete Python-based location-based service marketplace platform that connects customers with local service providers (vendors). The application allows customers to book various services like car detailing, cleaning, cooking, and other errands, while providing vendors with a platform to manage their services and bookings with location-based matching and secure payment processing.
+ErrandX is a complete Python-based location-based service marketplace platform that connects customers with local service providers (vendors). The application allows customers to book various services like car detailing, cleaning, cooking and other errands while providing vendors with a platform to manage their services and bookings with location-based matching and secure payment processing.
 
 ## System Architecture
 
@@ -41,7 +41,7 @@ ErrandX is a complete Python-based location-based service marketplace platform t
 
 ### Database Schema
 - **Users**: Customer and vendor accounts with role-based access
-- **Vendors**: Business profiles with ratings, location, and service offerings
+- **Vendors**: Business profiles with ratings, location and service offerings
 - **Services**: Predefined service categories and types
 - **Bookings**: Service requests with status tracking and payment handling
 - **Reviews**: Customer feedback system for vendors
